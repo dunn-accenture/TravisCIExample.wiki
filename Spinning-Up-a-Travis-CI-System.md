@@ -11,8 +11,9 @@ Clone/Fork from https://github.com/rouanw/build-window
 
 
 ### IN ROOT DIRECTORY
-If have not installed ruby via home-brew, install it now
-	REASON: the built in ruby directory (/usr/local/lib/) is not accessible for installing whatnot
+If have not installed ruby via homebrew, install it now
+
+	**REASON:** the built in ruby directory (/usr/local/lib/) is not accessible for installing whatnot
 	Using home-brew will install in the separate directory with no worries
 
 Install bundle ($ sudo gem install -n /usr/local/bin bundle)
