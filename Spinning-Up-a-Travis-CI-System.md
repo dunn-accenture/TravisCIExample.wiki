@@ -1,4 +1,4 @@
-Courtesy of: John MacGregor jmacgregor-accenture
+Courtesy of: John MacGregor @jmacgregor-accenture
 
 ## PREREQ
 
